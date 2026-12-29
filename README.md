@@ -1,7 +1,7 @@
 # Energy Analysis Project: Pyruvate Kinase (LPKR)
 
 Interface and mutational analysis of human erythrocyte pyruvate kinase (PDB **2VGB**)
-for the Biophysics course (Year 3).
+for the Biophysics course.
 
 **Authors:** Ian Rodríguez, Víctor Noguera, Jose Ramos
 
