@@ -1,0 +1,666 @@
+{
+  "interface": "A-C",
+  "total_dG": 368.8580017089844,
+  "total_elect": -133.4510040283203,
+  "total_vdw": 419.37701416015625,
+  "total_solv": 82.933,
+  "per_residue_chain1": [
+    {
+      "residue": "LYS348",
+      "res_num": 348,
+      "res_name": "LYS",
+      "dG_elect": -20.483999252319336,
+      "dG_vdw": 0.2070000022649765,
+      "dG_solv": 3.475,
+      "dG_total": -16.802000045776367
+    },
+    {
+      "residue": "GLU427",
+      "res_num": 427,
+      "res_name": "GLU",
+      "dG_elect": -7.548999786376953,
+      "dG_vdw": -5.861999988555908,
+      "dG_solv": 0.685,
+      "dG_total": -12.72700023651123
+    },
+    {
+      "residue": "ARG385",
+      "res_num": 385,
+      "res_name": "ARG",
+      "dG_elect": -10.911999702453613,
+      "dG_vdw": -11.48799991607666,
+      "dG_solv": 10.394,
+      "dG_total": -12.005000114440918
+    },
+    {
+      "residue": "LEU351",
+      "res_num": 351,
+      "res_name": "LEU",
+      "dG_elect": -0.03099999949336052,
+      "dG_vdw": -10.027999877929688,
+      "dG_solv": -1.577,
+      "dG_total": -11.63599967956543
+    },
+    {
+      "residue": "ILE78",
+      "res_num": 78,
+      "res_name": "ILE",
+      "dG_elect": -2.3329999446868896,
+      "dG_vdw": -6.660999774932861,
+      "dG_solv": -2.248,
+      "dG_total": -11.243000030517578
+    },
+    {
+      "residue": "ASP77",
+      "res_num": 77,
+      "res_name": "ASP",
+      "dG_elect": -6.789000034332275,
+      "dG_vdw": -3.049999952316284,
+      "dG_solv": 0.919,
+      "dG_total": -8.920999526977539
+    },
+    {
+      "residue": "LYS321",
+      "res_num": 321,
+      "res_name": "LYS",
+      "dG_elect": -8.944000244140625,
+      "dG_vdw": -2.193000078201294,
+      "dG_solv": 2.327,
+      "dG_total": -8.8100004196167
+    },
+    {
+      "residue": "CYS74",
+      "res_num": 74,
+      "res_name": "CYS",
+      "dG_elect": -2.930999994277954,
+      "dG_vdw": -5.109000205993652,
+      "dG_solv": -0.766,
+      "dG_total": -8.805999755859375
+    },
+    {
+      "residue": "ASP79",
+      "res_num": 79,
+      "res_name": "ASP",
+      "dG_elect": -7.177000045776367,
+      "dG_vdw": -3.878999948501587,
+      "dG_solv": 2.436,
+      "dG_total": -8.621000289916992
+    },
+    {
+      "residue": "LEU76",
+      "res_num": 76,
+      "res_name": "LEU",
+      "dG_elect": -0.8330000042915344,
+      "dG_vdw": -6.839000225067139,
+      "dG_solv": -0.396,
+      "dG_total": -8.067999839782715
+    },
+    {
+      "residue": "LYS354",
+      "res_num": 354,
+      "res_name": "LYS",
+      "dG_elect": -3.806999921798706,
+      "dG_vdw": -4.59499979019165,
+      "dG_solv": 0.74,
+      "dG_total": -7.6620001792907715
+    },
+    {
+      "residue": "ALA386",
+      "res_num": 386,
+      "res_name": "ALA",
+      "dG_elect": -0.5389999747276306,
+      "dG_vdw": -6.010000228881836,
+      "dG_solv": -0.852,
+      "dG_total": -7.401000022888184
+    },
+    {
+      "residue": "GLU81",
+      "res_num": 81,
+      "res_name": "GLU",
+      "dG_elect": -5.921000003814697,
+      "dG_vdw": -1.937999963760376,
+      "dG_solv": 0.739,
+      "dG_total": -7.119999885559082
+    },
+    {
+      "residue": "LEU70",
+      "res_num": 70,
+      "res_name": "LEU",
+      "dG_elect": -2.367000102996826,
+      "dG_vdw": -2.6619999408721924,
+      "dG_solv": -1.998,
+      "dG_total": -7.0269999504089355
+    },
+    {
+      "residue": "LEU73",
+      "res_num": 73,
+      "res_name": "LEU",
+      "dG_elect": -0.7239999771118164,
+      "dG_vdw": -5.454999923706055,
+      "dG_solv": -0.72,
+      "dG_total": -6.8979997634887695
+    },
+    {
+      "residue": "PHE350",
+      "res_num": 350,
+      "res_name": "PHE",
+      "dG_elect": 0.3179999887943268,
+      "dG_vdw": -4.811999797821045,
+      "dG_solv": -1.679,
+      "dG_total": -6.172999858856201
+    },
+    {
+      "residue": "MET355",
+      "res_num": 355,
+      "res_name": "MET",
+      "dG_elect": -0.8069999814033508,
+      "dG_vdw": -4.6529998779296875,
+      "dG_solv": -0.703,
+      "dG_total": -6.1620001792907715
+    },
+    {
+      "residue": "PHE69",
+      "res_num": 69,
+      "res_name": "PHE",
+      "dG_elect": -2.3929998874664307,
+      "dG_vdw": -3.7320001125335693,
+      "dG_solv": 0.004,
+      "dG_total": -6.119999885559082
+    },
+    {
+      "residue": "THR388",
+      "res_num": 388,
+      "res_name": "THR",
+      "dG_elect": -0.5690000057220459,
+      "dG_vdw": -4.105999946594238,
+      "dG_solv": -0.491,
+      "dG_total": -5.166999816894531
+    },
+    {
+      "residue": "ILE424",
+      "res_num": 424,
+      "res_name": "ILE",
+      "dG_elect": -0.6890000104904175,
+      "dG_vdw": -4.223999977111816,
+      "dG_solv": -0.213,
+      "dG_total": -5.125999927520752
+    },
+    {
+      "residue": "ASP390",
+      "res_num": 390,
+      "res_name": "ASP",
+      "dG_elect": -3.4100000858306885,
+      "dG_vdw": -1.9279999732971191,
+      "dG_solv": 0.547,
+      "dG_total": -4.791999816894531
+    },
+    {
+      "residue": "LYS380",
+      "res_num": 380,
+      "res_name": "LYS",
+      "dG_elect": -3.7179999351501465,
+      "dG_vdw": -2.7019999027252197,
+      "dG_solv": 1.661,
+      "dG_total": -4.758999824523926
+    },
+    {
+      "residue": "THR384",
+      "res_num": 384,
+      "res_name": "THR",
+      "dG_elect": -1.7769999504089355,
+      "dG_vdw": -2.249000072479248,
+      "dG_solv": -0.577,
+      "dG_total": -4.603000164031982
+    },
+    {
+      "residue": "GLY358",
+      "res_num": 358,
+      "res_name": "GLY",
+      "dG_elect": -0.43299999833106995,
+      "dG_vdw": -3.4130001068115234,
+      "dG_solv": -0.519,
+      "dG_total": -4.366000175476074
+    },
+    {
+      "residue": "ASP221",
+      "res_num": 221,
+      "res_name": "ASP",
+      "dG_elect": -3.494999885559082,
+      "dG_vdw": -1.128999948501587,
+      "dG_solv": 0.319,
+      "dG_total": -4.304999828338623
+    },
+    {
+      "residue": "SER389",
+      "res_num": 389,
+      "res_name": "SER",
+      "dG_elect": -2.0969998836517334,
+      "dG_vdw": -2.2890000343322754,
+      "dG_solv": 0.205,
+      "dG_total": -4.181000232696533
+    },
+    {
+      "residue": "ALA346",
+      "res_num": 346,
+      "res_name": "ALA",
+      "dG_elect": 0.5910000205039978,
+      "dG_vdw": -4.314000129699707,
+      "dG_solv": 0.051,
+      "dG_total": -3.671999931335449
+    },
+    {
+      "residue": "ALA392",
+      "res_num": 392,
+      "res_name": "ALA",
+      "dG_elect": -0.23100000619888306,
+      "dG_vdw": -2.86299991607666,
+      "dG_solv": -0.439,
+      "dG_total": -3.5329999923706055
+    },
+    {
+      "residue": "ILE344",
+      "res_num": 344,
+      "res_name": "ILE",
+      "dG_elect": -0.4050000011920929,
+      "dG_vdw": -2.4790000915527344,
+      "dG_solv": -0.203,
+      "dG_total": -3.0859999656677246
+    },
+    {
+      "residue": "ARG337",
+      "res_num": 337,
+      "res_name": "ARG",
+      "dG_elect": 1.281000018119812,
+      "dG_vdw": -6.801000118255615,
+      "dG_solv": 2.44,
+      "dG_total": -3.0799999237060547
+    },
+    {
+      "residue": "LEU362",
+      "res_num": 362,
+      "res_name": "LEU",
+      "dG_elect": -0.10400000214576721,
+      "dG_vdw": -2.132999897003174,
+      "dG_solv": -0.548,
+      "dG_total": -2.7850000858306885
+    },
+    {
+      "residue": "THR371",
+      "res_num": 371,
+      "res_name": "THR",
+      "dG_elect": -0.4059999883174896,
+      "dG_vdw": -2.2009999752044678,
+      "dG_solv": 0.027,
+      "dG_total": -2.5789999961853027
+    },
+    {
+      "residue": "GLU375",
+      "res_num": 375,
+      "res_name": "GLU",
+      "dG_elect": -0.6570000052452087,
+      "dG_vdw": -1.843999981880188,
+      "dG_solv": -0.062,
+      "dG_total": -2.562999963760376
+    },
+    {
+      "residue": "ARG382",
+      "res_num": 382,
+      "res_name": "ARG",
+      "dG_elect": -2.9590001106262207,
+      "dG_vdw": -4.84499979019165,
+      "dG_solv": 5.284,
+      "dG_total": -2.5199999809265137
+    },
+    {
+      "residue": "LEU396",
+      "res_num": 396,
+      "res_name": "LEU",
+      "dG_elect": 0.4099999964237213,
+      "dG_vdw": -2.437999963760376,
+      "dG_solv": -0.429,
+      "dG_total": -2.4579999446868896
+    },
+    {
+      "residue": "GLU440",
+      "res_num": 440,
+      "res_name": "GLU",
+      "dG_elect": -5.617000102996826,
+      "dG_vdw": 0.3059999942779541,
+      "dG_solv": 2.888,
+      "dG_total": -2.4230000972747803
+    },
+    {
+      "residue": "GLU387",
+      "res_num": 387,
+      "res_name": "GLU",
+      "dG_elect": 0.5950000286102295,
+      "dG_vdw": -3.119999885559082,
+      "dG_solv": 0.187,
+      "dG_total": -2.3389999866485596
+    },
+    {
+      "residue": "VAL349",
+      "res_num": 349,
+      "res_name": "VAL",
+      "dG_elect": 0.2669999897480011,
+      "dG_vdw": -2.375,
+      "dG_solv": -0.207,
+      "dG_total": -2.315000057220459
+    },
+    {
+      "residue": "ASP339",
+      "res_num": 339,
+      "res_name": "ASP",
+      "dG_elect": -1.8029999732971191,
+      "dG_vdw": -0.5109999775886536,
+      "dG_solv": 0.0,
+      "dG_total": -2.313999891281128
+    },
+    {
+      "residue": "ARG359",
+      "res_num": 359,
+      "res_name": "ARG",
+      "dG_elect": -6.183000087738037,
+      "dG_vdw": 1.6100000143051147,
+      "dG_solv": 2.306,
+      "dG_total": -2.2679998874664307
+    },
+    {
+      "residue": "LYS179",
+      "res_num": 179,
+      "res_name": "LYS",
+      "dG_elect": -4.25,
+      "dG_vdw": -1.343000054359436,
+      "dG_solv": 3.346,
+      "dG_total": -2.246000051498413
+    },
+    {
+      "residue": "GLY338",
+      "res_num": 338,
+      "res_name": "GLY",
+      "dG_elect": -2.496999979019165,
+      "dG_vdw": 0.4169999957084656,
+      "dG_solv": -0.073,
+      "dG_total": -2.1530001163482666
+    },
+    {
+      "residue": "LEU75",
+      "res_num": 75,
+      "res_name": "LEU",
+      "dG_elect": -0.3529999852180481,
+      "dG_vdw": -1.6480000019073486,
+      "dG_solv": -0.064,
+      "dG_total": -2.065999984741211
+    },
+    {
+      "residue": "ALA428",
+      "res_num": 428,
+      "res_name": "ALA",
+      "dG_elect": -0.2240000069141388,
+      "dG_vdw": -1.5709999799728394,
+      "dG_solv": -0.046,
+      "dG_total": -1.840999960899353
+    },
+    {
+      "residue": "SER80",
+      "res_num": 80,
+      "res_name": "SER",
+      "dG_elect": -0.9079999923706055,
+      "dG_vdw": -0.9330000281333923,
+      "dG_solv": 0.034,
+      "dG_total": -1.8070000410079956
+    },
+    {
+      "residue": "LEU441",
+      "res_num": 441,
+      "res_name": "LEU",
+      "dG_elect": -0.03099999949336052,
+      "dG_vdw": -1.4459999799728394,
+      "dG_solv": -0.173,
+      "dG_total": -1.649999976158142
+    },
+    {
+      "residue": "ALA431",
+      "res_num": 431,
+      "res_name": "ALA",
+      "dG_elect": -0.014000000432133675,
+      "dG_vdw": -1.4160000085830688,
+      "dG_solv": -0.208,
+      "dG_total": -1.6380000114440918
+    },
+    {
+      "residue": "ILE342",
+      "res_num": 342,
+      "res_name": "ILE",
+      "dG_elect": 0.08799999952316284,
+      "dG_vdw": -1.5839999914169312,
+      "dG_solv": -0.119,
+      "dG_total": -1.6150000095367432
+    },
+    {
+      "residue": "MET373",
+      "res_num": 373,
+      "res_name": "MET",
+      "dG_elect": 0.22599999606609344,
+      "dG_vdw": -1.6260000467300415,
+      "dG_solv": 0.001,
+      "dG_total": -1.399999976158142
+    },
+    {
+      "residue": "ASN361",
+      "res_num": 361,
+      "res_name": "ASN",
+      "dG_elect": -0.13699999451637268,
+      "dG_vdw": -1.284999966621399,
+      "dG_solv": 0.113,
+      "dG_total": -1.309000015258789
+    },
+    {
+      "residue": "GLY341",
+      "res_num": 341,
+      "res_name": "GLY",
+      "dG_elect": 0.5619999766349792,
+      "dG_vdw": -1.8140000104904175,
+      "dG_solv": -0.003,
+      "dG_total": -1.2549999952316284
+    },
+    {
+      "residue": "PRO383",
+      "res_num": 383,
+      "res_name": "PRO",
+      "dG_elect": 0.3409999907016754,
+      "dG_vdw": -1.4579999446868896,
+      "dG_solv": -0.101,
+      "dG_total": -1.218000054359436
+    },
+    {
+      "residue": "ARG443",
+      "res_num": 443,
+      "res_name": "ARG",
+      "dG_elect": -0.22699999809265137,
+      "dG_vdw": -0.8450000286102295,
+      "dG_solv": -0.084,
+      "dG_total": -1.156000018119812
+    },
+    {
+      "residue": "ALA352",
+      "res_num": 352,
+      "res_name": "ALA",
+      "dG_elect": 0.10899999737739563,
+      "dG_vdw": -1.0870000123977661,
+      "dG_solv": -0.01,
+      "dG_total": -0.9879999756813049
+    },
+    {
+      "residue": "PRO381",
+      "res_num": 381,
+      "res_name": "PRO",
+      "dG_elect": -0.07100000232458115,
+      "dG_vdw": -0.1289999932050705,
+      "dG_solv": -0.775,
+      "dG_total": -0.9739999771118164
+    },
+    {
+      "residue": "ASN393",
+      "res_num": 393,
+      "res_name": "ASN",
+      "dG_elect": -3.1470000743865967,
+      "dG_vdw": -2.5399999618530273,
+      "dG_solv": 4.742,
+      "dG_total": -0.9459999799728394
+    },
+    {
+      "residue": "ALA444",
+      "res_num": 444,
+      "res_name": "ALA",
+      "dG_elect": -0.1720000058412552,
+      "dG_vdw": -0.609000027179718,
+      "dG_solv": -0.105,
+      "dG_total": -0.8859999775886536
+    },
+    {
+      "residue": "VAL320",
+      "res_num": 320,
+      "res_name": "VAL",
+      "dG_elect": 0.24400000274181366,
+      "dG_vdw": -0.5009999871253967,
+      "dG_solv": -0.315,
+      "dG_total": -0.5720000267028809
+    },
+    {
+      "residue": "PRO82",
+      "res_num": 82,
+      "res_name": "PRO",
+      "dG_elect": 0.3109999895095825,
+      "dG_vdw": -0.8610000014305115,
+      "dG_solv": -0.001,
+      "dG_total": -0.5509999990463257
+    },
+    {
+      "residue": "GLY243",
+      "res_num": 243,
+      "res_name": "GLY",
+      "dG_elect": -0.2770000100135803,
+      "dG_vdw": -0.9829999804496765,
+      "dG_solv": 0.806,
+      "dG_total": -0.45399999618530273
+    },
+    {
+      "residue": "GLN60",
+      "res_num": 60,
+      "res_name": "GLN",
+      "dG_elect": 0.06599999964237213,
+      "dG_vdw": -1.8070000410079956,
+      "dG_solv": 1.311,
+      "dG_total": -0.4300000071525574
+    },
+    {
+      "residue": "MET420",
+      "res_num": 420,
+      "res_name": "MET",
+      "dG_elect": 0.1420000046491623,
+      "dG_vdw": 0.014000000432133675,
+      "dG_solv": -0.495,
+      "dG_total": -0.33799999952316284
+    },
+    {
+      "residue": "ASP397",
+      "res_num": 397,
+      "res_name": "ASP",
+      "dG_elect": 1.2580000162124634,
+      "dG_vdw": -1.4919999837875366,
+      "dG_solv": 0.435,
+      "dG_total": 0.20000000298023224
+    },
+    {
+      "residue": "ASN242",
+      "res_num": 242,
+      "res_name": "ASN",
+      "dG_elect": 0.41200000047683716,
+      "dG_vdw": -3.813999891281128,
+      "dG_solv": 3.613,
+      "dG_total": 0.21199999749660492
+    },
+    {
+      "residue": "HIE317",
+      "res_num": 317,
+      "res_name": "HIE",
+      "dG_elect": -4.9670000076293945,
+      "dG_vdw": 3.26200008392334,
+      "dG_solv": 2.323,
+      "dG_total": 0.6179999709129333
+    },
+    {
+      "residue": "GLN436",
+      "res_num": 436,
+      "res_name": "GLN",
+      "dG_elect": 1.3550000190734863,
+      "dG_vdw": -3.2249999046325684,
+      "dG_solv": 4.34,
+      "dG_total": 2.4709999561309814
+    },
+    {
+      "residue": "TYR218",
+      "res_num": 218,
+      "res_name": "TYR",
+      "dG_elect": -0.26600000262260437,
+      "dG_vdw": 2.197999954223633,
+      "dG_solv": 0.594,
+      "dG_total": 2.5260000228881836
+    },
+    {
+      "residue": "THR68",
+      "res_num": 68,
+      "res_name": "THR",
+      "dG_elect": -1.1460000276565552,
+      "dG_vdw": 4.5929999351501465,
+      "dG_solv": -0.809,
+      "dG_total": 2.638000011444092
+    },
+    {
+      "residue": "GLY222",
+      "res_num": 222,
+      "res_name": "GLY",
+      "dG_elect": -0.800000011920929,
+      "dG_vdw": 8.807000160217285,
+      "dG_solv": 0.471,
+      "dG_total": 8.477999687194824
+    },
+    {
+      "residue": "GLN372",
+      "res_num": 372,
+      "res_name": "GLN",
+      "dG_elect": -4.633999824523926,
+      "dG_vdw": 13.359999656677246,
+      "dG_solv": 4.165,
+      "dG_total": 12.892000198364258
+    },
+    {
+      "residue": "LEU223",
+      "res_num": 223,
+      "res_name": "LEU",
+      "dG_elect": -0.17900000512599945,
+      "dG_vdw": 67.25299835205078,
+      "dG_solv": -1.138,
+      "dG_total": 65.93599700927734
+    },
+    {
+      "residue": "ALA423",
+      "res_num": 423,
+      "res_name": "ALA",
+      "dG_elect": -0.11800000071525574,
+      "dG_vdw": 72.14099884033203,
+      "dG_solv": -0.338,
+      "dG_total": 71.68499755859375
+    },
+    {
+      "residue": "GLU347",
+      "res_num": 347,
+      "res_name": "GLU",
+      "dG_elect": 1.4880000352859497,
+      "dG_vdw": 425.6650085449219,
+      "dG_solv": -0.547,
+      "dG_total": 426.60699462890625
+    }
+  ]
+}

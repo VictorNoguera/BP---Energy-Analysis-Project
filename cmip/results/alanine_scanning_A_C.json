@@ -1,0 +1,659 @@
+[
+  {
+    "residue": "ARG385",
+    "res_num": 385,
+    "res_name": "ARG",
+    "ddG_elect": 9.821000099182129,
+    "ddG_vdw": 9.27400016784668,
+    "ddG_total": 19.094999313354492,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LYS348",
+    "res_num": 348,
+    "res_name": "LYS",
+    "ddG_elect": 18.510000228881836,
+    "ddG_vdw": -3.1459999084472656,
+    "ddG_total": 15.36400032043457,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "GLU427",
+    "res_num": 427,
+    "res_name": "GLU",
+    "ddG_elect": 6.552000045776367,
+    "ddG_vdw": 3.7869999408721924,
+    "ddG_total": 10.33899974822998,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LYS321",
+    "res_num": 321,
+    "res_name": "LYS",
+    "ddG_elect": 8.026000022888184,
+    "ddG_vdw": 1.8569999933242798,
+    "ddG_total": 9.883000373840332,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ASP79",
+    "res_num": 79,
+    "res_name": "ASP",
+    "ddG_elect": 5.640999794006348,
+    "ddG_vdw": 2.4579999446868896,
+    "ddG_total": 8.097999572753906,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "GLU81",
+    "res_num": 81,
+    "res_name": "GLU",
+    "ddG_elect": 6.306000232696533,
+    "ddG_vdw": 1.4830000400543213,
+    "ddG_total": 7.789000034332275,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ARG382",
+    "res_num": 382,
+    "res_name": "ARG",
+    "ddG_elect": 3.181999921798706,
+    "ddG_vdw": 4.26800012588501,
+    "ddG_total": 7.449999809265137,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ILE78",
+    "res_num": 78,
+    "res_name": "ILE",
+    "ddG_elect": -0.004999999888241291,
+    "ddG_vdw": 7.080999851226807,
+    "ddG_total": 7.074999809265137,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LYS354",
+    "res_num": 354,
+    "res_name": "LYS",
+    "ddG_elect": 3.5250000953674316,
+    "ddG_vdw": 3.5190000534057617,
+    "ddG_total": 7.045000076293945,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LYS380",
+    "res_num": 380,
+    "res_name": "LYS",
+    "ddG_elect": 4.690000057220459,
+    "ddG_vdw": 2.322000026702881,
+    "ddG_total": 7.013000011444092,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LEU351",
+    "res_num": 351,
+    "res_name": "LEU",
+    "ddG_elect": 0.06199999898672104,
+    "ddG_vdw": 6.4039998054504395,
+    "ddG_total": 6.466000080108643,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ASP77",
+    "res_num": 77,
+    "res_name": "ASP",
+    "ddG_elect": 5.281000137329102,
+    "ddG_vdw": 1.0850000381469727,
+    "ddG_total": 6.366000175476074,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LYS179",
+    "res_num": 179,
+    "res_name": "LYS",
+    "ddG_elect": 3.2170000076293945,
+    "ddG_vdw": 1.4839999675750732,
+    "ddG_total": 4.701000213623047,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ASN393",
+    "res_num": 393,
+    "res_name": "ASN",
+    "ddG_elect": 3.5899999141693115,
+    "ddG_vdw": 0.8450000286102295,
+    "ddG_total": 4.434000015258789,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ASP390",
+    "res_num": 390,
+    "res_name": "ASP",
+    "ddG_elect": 3.3440001010894775,
+    "ddG_vdw": 0.546999990940094,
+    "ddG_total": 3.8910000324249268,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "GLU440",
+    "res_num": 440,
+    "res_name": "GLU",
+    "ddG_elect": 5.474999904632568,
+    "ddG_vdw": -1.9980000257492065,
+    "ddG_total": 3.4779999256134033,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LEU70",
+    "res_num": 70,
+    "res_name": "LEU",
+    "ddG_elect": 0.3140000104904175,
+    "ddG_vdw": 3.134000062942505,
+    "ddG_total": 3.447000026702881,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "CYS74",
+    "res_num": 74,
+    "res_name": "CYS",
+    "ddG_elect": 0.335999995470047,
+    "ddG_vdw": 2.742000102996826,
+    "ddG_total": 3.078000068664551,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LEU76",
+    "res_num": 76,
+    "res_name": "LEU",
+    "ddG_elect": -0.1589999943971634,
+    "ddG_vdw": 3.0789999961853027,
+    "ddG_total": 2.9200000762939453,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "MET355",
+    "res_num": 355,
+    "res_name": "MET",
+    "ddG_elect": 0.22100000083446503,
+    "ddG_vdw": 2.691999912261963,
+    "ddG_total": 2.9130001068115234,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "PHE350",
+    "res_num": 350,
+    "res_name": "PHE",
+    "ddG_elect": 0.10300000011920929,
+    "ddG_vdw": 2.76200008392334,
+    "ddG_total": 2.865000009536743,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "LEU73",
+    "res_num": 73,
+    "res_name": "LEU",
+    "ddG_elect": 0.07199999690055847,
+    "ddG_vdw": 2.628999948501587,
+    "ddG_total": 2.7009999752044678,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ARG359",
+    "res_num": 359,
+    "res_name": "ARG",
+    "ddG_elect": 5.711999893188477,
+    "ddG_vdw": -3.11299991607666,
+    "ddG_total": 2.5989999771118164,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ARG337",
+    "res_num": 337,
+    "res_name": "ARG",
+    "ddG_elect": -2.0239999294281006,
+    "ddG_vdw": 4.604000091552734,
+    "ddG_total": 2.5810000896453857,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ASN242",
+    "res_num": 242,
+    "res_name": "ASN",
+    "ddG_elect": -0.14499999582767487,
+    "ddG_vdw": 2.680999994277954,
+    "ddG_total": 2.5360000133514404,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "PHE69",
+    "res_num": 69,
+    "res_name": "PHE",
+    "ddG_elect": 0.08500000089406967,
+    "ddG_vdw": 2.424999952316284,
+    "ddG_total": 2.509999990463257,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ASP221",
+    "res_num": 221,
+    "res_name": "ASP",
+    "ddG_elect": 2.187000036239624,
+    "ddG_vdw": 0.2800000011920929,
+    "ddG_total": 2.4670000076293945,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "THR388",
+    "res_num": 388,
+    "res_name": "THR",
+    "ddG_elect": -0.22300000488758087,
+    "ddG_vdw": 2.494999885559082,
+    "ddG_total": 2.2709999084472656,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "GLU375",
+    "res_num": 375,
+    "res_name": "GLU",
+    "ddG_elect": 1.1720000505447388,
+    "ddG_vdw": 1.0049999952316284,
+    "ddG_total": 2.177000045776367,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ILE424",
+    "res_num": 424,
+    "res_name": "ILE",
+    "ddG_elect": -0.023000000044703484,
+    "ddG_vdw": 2.0959999561309814,
+    "ddG_total": 2.072999954223633,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "ARG443",
+    "res_num": 443,
+    "res_name": "ARG",
+    "ddG_elect": 1.2100000381469727,
+    "ddG_vdw": 0.8629999756813049,
+    "ddG_total": 2.072000026702881,
+    "classification": "Hotspot (Major, ddG >= 2.0)"
+  },
+  {
+    "residue": "GLN436",
+    "res_num": 436,
+    "res_name": "GLN",
+    "ddG_elect": -1.281999945640564,
+    "ddG_vdw": 3.0899999141693115,
+    "ddG_total": 1.809000015258789,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "ILE344",
+    "res_num": 344,
+    "res_name": "ILE",
+    "ddG_elect": -0.09600000083446503,
+    "ddG_vdw": 1.8389999866485596,
+    "ddG_total": 1.7430000305175781,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "ASP339",
+    "res_num": 339,
+    "res_name": "ASP",
+    "ddG_elect": 1.5499999523162842,
+    "ddG_vdw": 0.04399999976158142,
+    "ddG_total": 1.593999981880188,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "LEU396",
+    "res_num": 396,
+    "res_name": "LEU",
+    "ddG_elect": -0.2639999985694885,
+    "ddG_vdw": 1.8550000190734863,
+    "ddG_total": 1.590999960899353,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "GLU387",
+    "res_num": 387,
+    "res_name": "GLU",
+    "ddG_elect": -0.26499998569488525,
+    "ddG_vdw": 1.6859999895095825,
+    "ddG_total": 1.4210000038146973,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "THR384",
+    "res_num": 384,
+    "res_name": "THR",
+    "ddG_elect": -0.8080000281333923,
+    "ddG_vdw": 2.117000102996826,
+    "ddG_total": 1.309000015258789,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "LEU362",
+    "res_num": 362,
+    "res_name": "LEU",
+    "ddG_elect": -0.027000000700354576,
+    "ddG_vdw": 1.2690000534057617,
+    "ddG_total": 1.2419999837875366,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "VAL349",
+    "res_num": 349,
+    "res_name": "VAL",
+    "ddG_elect": 0.17399999499320984,
+    "ddG_vdw": 0.9259999990463257,
+    "ddG_total": 1.100000023841858,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "GLN60",
+    "res_num": 60,
+    "res_name": "GLN",
+    "ddG_elect": -0.5569999814033508,
+    "ddG_vdw": 1.6510000228881836,
+    "ddG_total": 1.093999981880188,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "THR371",
+    "res_num": 371,
+    "res_name": "THR",
+    "ddG_elect": 0.3319999873638153,
+    "ddG_vdw": 0.7059999704360962,
+    "ddG_total": 1.0369999408721924,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "ILE342",
+    "res_num": 342,
+    "res_name": "ILE",
+    "ddG_elect": 0.009999999776482582,
+    "ddG_vdw": 1.0,
+    "ddG_total": 1.0099999904632568,
+    "classification": "Warmspot (Moderate, 1.0 <= ddG < 2.0)"
+  },
+  {
+    "residue": "THR68",
+    "res_num": 68,
+    "res_name": "THR",
+    "ddG_elect": -1.0880000591278076,
+    "ddG_vdw": 2.055000066757202,
+    "ddG_total": 0.9670000076293945,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "PRO383",
+    "res_num": 383,
+    "res_name": "PRO",
+    "ddG_elect": 0.2280000001192093,
+    "ddG_vdw": 0.5809999704360962,
+    "ddG_total": 0.8090000152587891,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "HIE317",
+    "res_num": 317,
+    "res_name": "HIE",
+    "ddG_elect": 4.751999855041504,
+    "ddG_vdw": -3.944000005722046,
+    "ddG_total": 0.8080000281333923,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "LEU441",
+    "res_num": 441,
+    "res_name": "LEU",
+    "ddG_elect": 0.014999999664723873,
+    "ddG_vdw": 0.7789999842643738,
+    "ddG_total": 0.7940000295639038,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "SER80",
+    "res_num": 80,
+    "res_name": "SER",
+    "ddG_elect": 0.6859999895095825,
+    "ddG_vdw": 0.03500000014901161,
+    "ddG_total": 0.7210000157356262,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "SER389",
+    "res_num": 389,
+    "res_name": "SER",
+    "ddG_elect": 1.694000005722046,
+    "ddG_vdw": -1.156999945640564,
+    "ddG_total": 0.5379999876022339,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "ASN361",
+    "res_num": 361,
+    "res_name": "ASN",
+    "ddG_elect": 0.06300000101327896,
+    "ddG_vdw": 0.40799999237060547,
+    "ddG_total": 0.47099998593330383,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "MET373",
+    "res_num": 373,
+    "res_name": "MET",
+    "ddG_elect": 0.0989999994635582,
+    "ddG_vdw": 0.3269999921321869,
+    "ddG_total": 0.4259999990463257,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "ASP397",
+    "res_num": 397,
+    "res_name": "ASP",
+    "ddG_elect": -0.5659999847412109,
+    "ddG_vdw": 0.7329999804496765,
+    "ddG_total": 0.16699999570846558,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "PRO82",
+    "res_num": 82,
+    "res_name": "PRO",
+    "ddG_elect": -0.49399998784065247,
+    "ddG_vdw": 0.6259999871253967,
+    "ddG_total": 0.13199999928474426,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "LEU75",
+    "res_num": 75,
+    "res_name": "LEU",
+    "ddG_elect": -0.3499999940395355,
+    "ddG_vdw": 0.3840000033378601,
+    "ddG_total": 0.03400000184774399,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "GLY222",
+    "res_num": 222,
+    "res_name": "GLY",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Glycine)"
+  },
+  {
+    "residue": "GLY243",
+    "res_num": 243,
+    "res_name": "GLY",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Glycine)"
+  },
+  {
+    "residue": "GLY338",
+    "res_num": 338,
+    "res_name": "GLY",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Glycine)"
+  },
+  {
+    "residue": "GLY341",
+    "res_num": 341,
+    "res_name": "GLY",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Glycine)"
+  },
+  {
+    "residue": "ALA346",
+    "res_num": 346,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "ALA352",
+    "res_num": 352,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "GLY358",
+    "res_num": 358,
+    "res_name": "GLY",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Glycine)"
+  },
+  {
+    "residue": "ALA386",
+    "res_num": 386,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "ALA392",
+    "res_num": 392,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "ALA423",
+    "res_num": 423,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "ALA428",
+    "res_num": 428,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "ALA431",
+    "res_num": 431,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "ALA444",
+    "res_num": 444,
+    "res_name": "ALA",
+    "ddG_elect": 0.0,
+    "ddG_vdw": 0.0,
+    "ddG_total": 0.0,
+    "classification": "Neutral (Wild-Type Ala)"
+  },
+  {
+    "residue": "PRO381",
+    "res_num": 381,
+    "res_name": "PRO",
+    "ddG_elect": 0.4320000112056732,
+    "ddG_vdw": -0.5139999985694885,
+    "ddG_total": -0.0820000022649765,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "MET420",
+    "res_num": 420,
+    "res_name": "MET",
+    "ddG_elect": -0.18400000035762787,
+    "ddG_vdw": -0.27399998903274536,
+    "ddG_total": -0.45899999141693115,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "VAL320",
+    "res_num": 320,
+    "res_name": "VAL",
+    "ddG_elect": -0.2840000092983246,
+    "ddG_vdw": -0.33899998664855957,
+    "ddG_total": -0.6230000257492065,
+    "classification": "Neutral"
+  },
+  {
+    "residue": "TYR218",
+    "res_num": 218,
+    "res_name": "TYR",
+    "ddG_elect": 0.10300000011920929,
+    "ddG_vdw": -2.2820000648498535,
+    "ddG_total": -2.178999900817871,
+    "classification": "Unfavorable WT (Mutation to Ala improves binding)"
+  },
+  {
+    "residue": "GLN372",
+    "res_num": 372,
+    "res_name": "GLN",
+    "ddG_elect": 4.499000072479248,
+    "ddG_vdw": -16.791000366210938,
+    "ddG_total": -12.293000221252441,
+    "classification": "Unfavorable WT (Mutation to Ala improves binding)"
+  },
+  {
+    "residue": "LEU223",
+    "res_num": 223,
+    "res_name": "LEU",
+    "ddG_elect": -0.4440000057220459,
+    "ddG_vdw": -69.73400115966797,
+    "ddG_total": -70.177001953125,
+    "classification": "Unfavorable WT (Mutation to Ala improves binding)"
+  },
+  {
+    "residue": "GLU347",
+    "res_num": 347,
+    "res_name": "GLU",
+    "ddG_elect": 0.40400001406669617,
+    "ddG_vdw": -430.9330139160156,
+    "ddG_total": -430.52801513671875,
+    "classification": "Unfavorable WT (Mutation to Ala improves binding)"
+  }
+]
