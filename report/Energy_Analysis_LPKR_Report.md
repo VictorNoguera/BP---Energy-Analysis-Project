@@ -6,7 +6,8 @@ pagetitle: "Energy Analysis Project: Pyruvate Kinase (LPKR)"
 
 **Course:** Biophysics (Year 3)  
 **PDB Code:** `2VGB`  
-**Authors:** Ian Rodríguez, Víctor Noguera, Jose Ramos
+**Authors:** Ian Rodríguez, Víctor Noguera, Jose Ramos  
+**Code repository:** <https://github.com/VictorNoguera/BP---Energy-Analysis-Project>
 
 ------------------------------------------------------------------------
 
@@ -454,11 +455,17 @@ In this project, we analyzed the quaternary structure and interfaces of human Py
 6. Lindorff-Larsen K *et al.* Improved side-chain torsion potentials for the Amber ff99SB protein force field. *Proteins* 78:1950--1958 (2010).
 7. Schymkowitz J, Borg J, Stricher F, Nys R, Rousseau F, Serrano L. The FoldX web server: an online force field. *Nucleic Acids Res* 33:W382--W388 (2005).
 
+## Use of AI tools
+
+Generative AI (Claude) was used to help structure the analysis, write and debug the scripts, and prepare a first draft of the text. The results were checked against the raw outputs in `results/`, and the report was reviewed by the authors.
+
 ## Code Availability
+
+All the code is available at <https://github.com/VictorNoguera/BP---Energy-Analysis-Project>
 
 | Folder / script | Purpose |
 |---|---|
-| `cmip/02_find_interface.py`, `cmip/03_calc_energy.py` | CMIP setup: interface residues and interaction energies |
+| `cmip/01_clean_structure.sh`, `02_find_interface.py`, `03_calc_energy.py`, `04_alanine_scanning.py` | CMIP setup: structure preparation, interface residues, interaction energies and alanine scanning |
 | `amber/setup/2vgb_check_setup.ipynb` | Structure checking and `pdb2gmx` (course notebook) |
 | `amber/scripts/analysis.py` | Course steps 8--10: energy functions and A-B energy |
 | `amber/scripts/01_build_system.sh`, `his_states.py` | `pdb2gmx` → `gmx dump` → `prepare_files_from_gromacs.py` + restrained minimization |
